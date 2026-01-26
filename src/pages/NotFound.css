@@ -1,0 +1,381 @@
+/* NotFound Page Styles */
+.not-found-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+  padding: 2rem;
+}
+
+.not-found-content {
+  background: white;
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Animated Health Icon */
+.health-icon {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 2rem;
+}
+
+.heart-beat {
+  font-size: 4rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0% { transform: translate(-50%, -50%) scale(1); }
+  25% { transform: translate(-50%, -50%) scale(1.1); }
+  50% { transform: translate(-50%, -50%) scale(1); }
+  75% { transform: translate(-50%, -50%) scale(1.1); }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+.pulse-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120px;
+  height: 120px;
+  border: 2px solid #ff6b6b;
+  border-radius: 50%;
+  opacity: 0;
+  animation: pulse 3s ease-out infinite;
+}
+
+.pulse-ring.delay-1 {
+  animation-delay: 1s;
+}
+
+.pulse-ring.delay-2 {
+  animation-delay: 2s;
+}
+
+@keyframes pulse {
+  0% {
+    transform: translate(-50%, -50%) scale(0.1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+  }
+}
+
+/* Typography */
+.not-found-title {
+  font-size: 5rem;
+  font-weight: 800;
+  color: #ff6b6b;
+  margin: 0;
+  line-height: 1;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.not-found-subtitle {
+  font-size: 2rem;
+  color: #333;
+  margin: 0.5rem 0 1.5rem;
+  font-weight: 600;
+}
+
+.not-found-message {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Health Suggestions */
+.health-suggestions {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  border-left: 4px solid #4d96ff;
+}
+
+.health-suggestions h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.suggestions-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  text-align: left;
+}
+
+.suggestions-list li {
+  padding: 0.5rem;
+  background: white;
+  border-radius: 5px;
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Action Buttons */
+.not-found-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 2.5rem 0;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #4d96ff 0%, #6a5af9 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(77, 150, 255, 0.3);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #20c997 0%, #1aae8f 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(32, 201, 151, 0.3);
+}
+
+.btn-tertiary {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff5252 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Health Tips */
+.health-tips {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  border-left: 4px solid #2196f3;
+}
+
+.health-tips h4 {
+  color: #1565c0;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.tip-text {
+  color: #0d47a1;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Emergency Info */
+.emergency-info {
+  background: #fff3e0;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border: 2px solid #ff9800;
+}
+
+.emergency-note {
+  color: #e65100;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Safety Message */
+.safety-message {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.safety-message p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Decorative Health Elements */
+.health-elements {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.element {
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0.1;
+  animation: float 6s ease-in-out infinite;
+}
+
+.element.fruit {
+  top: 10%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.element.exercise {
+  top: 20%;
+  right: 15%;
+  animation-delay: 1s;
+}
+
+.element.water {
+  bottom: 30%;
+  left: 15%;
+  animation-delay: 2s;
+}
+
+.element.sleep {
+  bottom: 20%;
+  right: 20%;
+  animation-delay: 3s;
+}
+
+.element.heart {
+  top: 50%;
+  right: 10%;
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(10deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .not-found-container {
+    padding: 1rem;
+  }
+  
+  .not-found-content {
+    padding: 2rem 1.5rem;
+  }
+  
+  .not-found-title {
+    font-size: 3.5rem;
+  }
+  
+  .not-found-subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .suggestions-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .not-found-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .health-icon {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .heart-beat {
+    font-size: 3rem;
+  }
+  
+  .element {
+    font-size: 1.5rem;
+    opacity: 0.05;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .not-found-container {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  }
+  
+  .not-found-content {
+    background: #0f3460;
+    color: #e3f2fd;
+  }
+  
+  .not-found-subtitle {
+    color: #e3f2fd;
+  }
+  
+  .not-found-message {
+    color: #bbdefb;
+  }
+  
+  .health-suggestions {
+    background: #1a237e;
+  }
+  
+  .suggestions-list li {
+    background: #283593;
+    color: #c5cae9;
+  }
+  
+  .health-tips {
+    background: linear-gradient(135deg, #0d47a1 0%, #1565c0 100%);
+  }
+  
+  .tip-text {
+    color: #bbdefb;
+  }
+  
+  .emergency-info {
+    background: #ff6f00;
+  }
+  
+  .emergency-note {
+    color: white;
+  }
+}
